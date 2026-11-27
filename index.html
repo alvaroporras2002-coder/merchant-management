@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DoorDash Merchant Desk — macOS Bento Glass Studio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF3008'/%3E%3Cstop offset='100%25' stop-color='%23B81D00'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='4' y='4' width='56' height='56' rx='16' fill='url(%23g)'/%3E%3Cpath d='M18 24h22c4.4 0 8 3.2 8 7.5S44.4 39 40 39H25l-4 7h-3l3-10h19c2.2 0 4-1.5 4-3.5S42.2 27 40 27H18v-3z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
 
   <!-- Chart.js for interactive operational & regional analytics -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -2573,176 +2574,7 @@
     }
 
   </style>
-  <style>
-    .dd-inline-store-portal {
-      margin-top: 14px;
-      border-radius: 18px;
-      background: var(--glass-tile-elevated);
-      border: 1.5px solid var(--accent-primary);
-      box-shadow: var(--shadow-bento-hover);
-      overflow: hidden;
-      animation: viewEnter 220ms var(--ease-macos) both;
-    }
-    .dd-inline-store-portal-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 16px;
-      background: var(--glass-chrome);
-      border-bottom: 1px solid var(--border-hairline);
-    }
-    .dd-inline-store-portal-frame-wrap {
-      position: relative;
-      width: 100%;
-      height: 540px;
-      background: var(--glass-recessed);
-    }
-    .dd-inline-store-portal-frame {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      display: block;
-      background: #ffffff;
-    }
-    .dd-inline-store-fallback {
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      background: var(--glass-recessed);
-      border-top: 1px solid var(--border-hairline);
-      font-size: 12.5px;
-    }
-  </style>
-  <style>
-    .dd-store-profile-view {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      animation: viewEnter 200ms var(--ease-macos) both;
-    }
-    .dd-store-profile-topbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 14px;
-      border-radius: 16px;
-      background: var(--glass-chrome);
-      border: 1px solid var(--border-hairline);
-    }
-    .dd-store-profile-hero {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 16px;
-      border-radius: 18px;
-      background: var(--glass-tile-elevated);
-      border: 1px solid var(--border-strong);
-      box-shadow: var(--shadow-bento);
-    }
-    .dd-store-profile-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-    @media (max-width: 580px) {
-      .dd-store-profile-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-    .dd-store-stat-box {
-      padding: 13px 15px;
-      border-radius: 15px;
-      background: var(--glass-tile);
-      border: 1px solid var(--border-hairline);
-    }
-  </style>
-  <style>
-    .dd-store-pill-actions {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-top: 10px;
-    }
-    .dd-store-mx-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: #1B385B;
-      color: #FFFFFF;
-      font-family: 'Calibri', 'Arial', sans-serif;
-      font-size: 12.5px;
-      font-weight: 700;
-      border: 1px solid rgba(15, 32, 54, 0.45);
-      box-shadow: 0 3px 8px rgba(27, 56, 91, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.28);
-      transition: transform 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
-    }
-    .dd-store-mx-pill:hover {
-      background: #132842;
-      transform: translateY(-1px);
-      box-shadow: 0 5px 12px rgba(27, 56, 91, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.34);
-    }
-    .dd-store-sf-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: #F8FAFC;
-      color: #162232;
-      font-family: 'Calibri', 'Arial', sans-serif;
-      font-size: 12.5px;
-      font-weight: 700;
-      border: 1px solid #C8D1DC;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06), inset 0 1px 0 #FFFFFF;
-      transition: transform 140ms ease, background-color 140ms ease, border-color 140ms ease;
-    }
-    .dd-store-sf-pill:hover {
-      background: #FFFFFF;
-      border-color: #9AA7B8;
-      transform: translateY(-1px);
-    }
-  </style>
-  <style>
-    .filter-bento {
-      padding: 15px 18px !important;
-      gap: 11px !important;
-      border-radius: 18px !important;
-    }
-    .filter-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-    .filter-chips-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border-hairline);
-    }
-    .dd-filter-clutter-hidden {
-      display: none !important;
-    }
-  </style>
-  <style>
-    .dd-portal-studio-bar {
-      display: none !important;
-    }
-  </style>
-  <style>
+            <style>
     /* v24 Unlock typography rules so custom fonts in titles, subtitles, headers & body apply everywhere */
     body, button, input, select, textarea, code {
       font-family: var(--dd-font-body, 'Calibri', 'Arial', Helvetica, sans-serif);
@@ -2890,9 +2722,412 @@
       background: rgba(15, 23, 42, 0.14) !important;
     }
   </style>
+    <style id="ddCleanPreloaderStyle">
+    #ddBootPreloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--dd-color-bg, var(--bg-page, #EFECE6));
+      background-image:
+        radial-gradient(circle at 18% 20%, color-mix(in srgb, var(--accent-secondary, #A88648) 24%, transparent), transparent 45%),
+        radial-gradient(circle at 82% 24%, color-mix(in srgb, var(--accent-primary, #224836) 24%, transparent), transparent 48%),
+        radial-gradient(circle at 50% 88%, color-mix(in srgb, var(--status-emerald, #225C40) 16%, transparent), transparent 52%);
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #ddBootPreloader.dd-preloader-done {
+      opacity: 0;
+      transform: scale(1.03);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .dd-splash-orb {
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      filter: blur(56px);
+      opacity: 0.35;
+      pointer-events: none;
+      background: radial-gradient(circle, var(--accent-secondary, #A88648), transparent 70%);
+      animation: ddSplashFloat 5.5s ease-in-out infinite alternate;
+    }
+    .dd-splash-orb.orb-left {
+      top: 12%;
+      left: 14%;
+      background: radial-gradient(circle, var(--accent-primary, #224836), transparent 70%);
+    }
+    .dd-splash-orb.orb-right {
+      bottom: 14%;
+      right: 14%;
+      animation-delay: -2.4s;
+    }
+
+    .dd-splash-card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 390px;
+      padding: 28px 30px 26px;
+      border-radius: 26px;
+      background: color-mix(in srgb, var(--dd-color-surface, var(--glass-tile-elevated, #FFFDF9)) 90%, transparent);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border: 1.5px solid var(--border-strong, rgba(92, 83, 69, 0.42));
+      box-shadow: 0 24px 60px rgba(20, 18, 15, 0.16),
+                  inset 0 2px 0 var(--glass-specular, rgba(255, 255, 255, 0.85));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 14px;
+      animation: ddSplashCardIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .dd-splash-stage {
+      position: relative;
+      width: 78px;
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .dd-splash-ring-outer {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2.5px dashed color-mix(in srgb, var(--accent-secondary, #A88648) 65%, transparent);
+      animation: ddSplashSpin 5s linear infinite;
+    }
+    .dd-splash-ring-arc {
+      position: absolute;
+      inset: 5px;
+      border-radius: 50%;
+      border: 3px solid transparent;
+      border-top-color: var(--accent-primary, #224836);
+      border-right-color: var(--accent-secondary, #A88648);
+      animation: ddSplashSpin 1.05s cubic-bezier(0.4, 0.15, 0.3, 0.85) infinite;
+    }
+    .dd-splash-emblem {
+      position: relative;
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #FF3008, #C92200);
+      color: #FFFFFF;
+      font-family: var(--dd-font-title, 'Calibri', 'Arial', sans-serif);
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 22px rgba(255, 48, 8, 0.28),
+                  inset 0 2px 0 rgba(255, 255, 255, 0.45);
+      animation: ddSplashPulse 1.8s ease-in-out infinite;
+    }
+
+    .dd-splash-title {
+      margin: 0;
+      font-family: var(--dd-font-title, 'Calibri', 'Arial', sans-serif);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--dd-color-title, var(--text-primary, #1D1B18));
+    }
+    .dd-splash-status-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--dd-font-subtitle, 'Calibri', 'Arial', sans-serif);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary, #46413A);
+      min-height: 18px;
+    }
+    .dd-splash-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--status-emerald, #225C40);
+      animation: ddSplashBlink 1.1s ease-in-out infinite;
+    }
+
+    .dd-splash-meter-wrap {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .dd-splash-track {
+      position: relative;
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--glass-recessed, #EBE6DD);
+      border: 1px solid var(--border-hairline, rgba(128, 118, 102, 0.25));
+      overflow: hidden;
+    }
+    .dd-splash-fill {
+      height: 100%;
+      width: 18%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent-primary, #224836), var(--accent-secondary, #A88648));
+      transition: width 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .dd-splash-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted, #666056);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .dd-splash-vibe-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--glass-recessed, #EBE6DD);
+      color: var(--text-secondary, #46413A);
+      border: 1px solid var(--border-hairline, rgba(128, 118, 102, 0.24));
+    }
+
+    @keyframes ddSplashCardIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes ddSplashSpin {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes ddSplashPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+    @keyframes ddSplashFloat {
+      from { transform: translate3d(0, 0, 0) scale(1); }
+      to { transform: translate3d(18px, -14px, 0) scale(1.08); }
+    }
+    @keyframes ddSplashBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.8); }
+    }
+
+    [data-motion="reduced"] #ddBootPreloader,
+    [data-motion="reduced"] .dd-splash-orb,
+    [data-motion="reduced"] .dd-splash-card,
+    [data-motion="reduced"] .dd-splash-ring-outer,
+    [data-motion="reduced"] .dd-splash-ring-arc,
+    [data-motion="reduced"] .dd-splash-emblem,
+    [data-motion="reduced"] .dd-splash-dot {
+      animation: none !important;
+      transition: opacity 150ms linear, visibility 150ms linear !important;
+    }
+  </style>
+  <style id="ddVibeCodingStyle">
+    /* =========================================================================
+       VIBE CODING STUDIO LAYER: SPOTLIGHT, MOOD CHIPS, ZEN FOCUS & LO-FI SOUND
+       ========================================================================= */
+    :root {
+      --vibe-spot-x: 50%;
+      --vibe-spot-y: 50%;
+    }
+
+    /* 1) Dynamic Greeting & Session Mood Ribbon */
+    .dd-vibe-ribbon {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 16px;
+      margin-bottom: 14px;
+      border-radius: 16px;
+      background: var(--glass-tile-elevated);
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--shadow-bento);
+    }
+    .dd-greeting-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .dd-greeting-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: color-mix(in srgb, var(--accent-primary) 13%, var(--glass-recessed) 87%);
+      color: var(--text-primary);
+      border: 1px solid var(--border-hairline);
+    }
+    .dd-vibe-day-pace {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .dd-mood-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      background: var(--glass-recessed);
+      padding: 3px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+    }
+    .dd-mood-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      border-radius: 9px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      transition: transform 140ms ease, background-color 160ms ease, color 140ms ease;
+    }
+    .dd-mood-btn:hover {
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.28);
+    }
+    .dd-mood-btn.active {
+      background: var(--accent-primary);
+      color: var(--text-inverse);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    /* 2) Cursor-following subtle spotlight on Bento tiles & KPI cells */
+    .kpi-bento-cell,
+    .bento-tile {
+      position: relative;
+    }
+    .kpi-bento-cell::after,
+    .bento-tile::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(
+        260px circle at var(--vibe-spot-x, 50%) var(--vibe-spot-y, 50%),
+        color-mix(in srgb, var(--accent-secondary) 14%, rgba(255, 255, 255, 0.25) 86%),
+        transparent 72%
+      );
+      transition: opacity 200ms ease;
+    }
+    .kpi-bento-cell:hover::after,
+    .bento-tile:hover::after {
+      opacity: 1;
+    }
+
+    /* 3) Tactile action flash for immediate feedback */
+    @keyframes ddActionPulse {
+      0% { transform: scale(1); box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-primary) 38%, transparent); }
+      45% { transform: scale(1.018); box-shadow: 0 0 0 6px transparent; }
+      100% { transform: scale(1); box-shadow: var(--shadow-bento); }
+    }
+    .dd-vibe-pop {
+      animation: ddActionPulse 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* 4) Atmosphere / Moods in Configuración */
+    .dd-vibe-preset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (max-width: 580px) {
+      .dd-vibe-preset-grid { grid-template-columns: 1fr; }
+    }
+    .dd-vibe-preset-btn {
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+      background: var(--glass-recessed);
+      color: var(--text-primary);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .dd-vibe-preset-btn:hover {
+      border-color: var(--accent-primary);
+      background: var(--glass-hover);
+    }
+    .dd-vibe-preset-title {
+      font-weight: 700;
+      font-size: 12.5px;
+    }
+    .dd-vibe-preset-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* 5) True Zen / Focus Mode when minimized */
+    body.dd-zen-focus .dd-vibe-ribbon,
+    body.dd-zen-focus .kpi-bento-matrix {
+      display: none !important;
+    }
+    body.dd-zen-focus .filter-bento {
+      border-color: var(--accent-primary);
+    }
+
+    /* Respect reduced motion */
+    [data-motion="reduced"] .kpi-bento-cell::after,
+    [data-motion="reduced"] .bento-tile::after,
+    [data-motion="reduced"] .dd-vibe-pop {
+      display: none !important;
+      animation: none !important;
+    }
+  </style>
 </head>
 <body>
 
+    <div id="ddBootPreloader" role="status" aria-live="polite" aria-label="Cargando DoorDash Merchant Desk">
+    <div class="dd-splash-orb orb-left"></div>
+    <div class="dd-splash-orb orb-right"></div>
+    <div class="dd-splash-card">
+      <div class="dd-splash-stage">
+        <div class="dd-splash-ring-outer"></div>
+        <div class="dd-splash-ring-arc"></div>
+        <div class="dd-splash-emblem">DD</div>
+      </div>
+
+      <div>
+        <h2 class="dd-splash-title">DoorDash Merchant Desk</h2>
+        <div class="dd-splash-status-row mt-1">
+          <span class="dd-splash-dot"></span>
+          <span id="ddSplashStatusText">Preparando espacio Bento Glass...</span>
+        </div>
+      </div>
+
+      <div class="dd-splash-meter-wrap">
+        <div class="dd-splash-track">
+          <div id="ddSplashBarFill" class="dd-splash-fill"></div>
+        </div>
+        <div class="dd-splash-meta">
+          <span id="ddSplashStageLabel">INICIALIZANDO</span>
+          <span id="ddSplashPctText">18%</span>
+        </div>
+      </div>
+
+      <span id="ddSplashVibeBadge" class="dd-splash-vibe-pill">✦ Vibe Coding Studio · Listo</span>
+    </div>
+  </div>
+  </div>
   <!-- File Inputs for CSV & JSON Backups -->
   <input type="file" id="csvFileInput" accept=".csv,text/csv" class="hidden" />
   <input type="file" id="jsonFileInput" accept=".json,application/json" class="hidden" />
@@ -3024,6 +3259,23 @@
     <section id="view-cartera" class="view-section">
 
       <!-- EMPTY STATE -->
+        <div id="ddVibeRibbon" class="dd-vibe-ribbon hidden" aria-label="Barra de ambiente y modo de sesión">
+    <div class="dd-greeting-wrap">
+      <span id="ddGreetingBadge" class="dd-greeting-badge">✨ Hola, buen día</span>
+      <span id="ddDayPaceText" class="dd-vibe-day-pace">Ritmo de trabajo activo</span>
+      <button type="button" id="ddSoundToggleBtn" class="btn btn-ghost btn-xs" onclick="ddToggleVibeSound()" title="Alternar sonido suave tipo macOS/lo-fi">
+        ♪ Sonido: ON
+      </button>
+    </div>
+
+    <div class="dd-mood-group" role="group" aria-label="Modo de sesión">
+      <button type="button" class="dd-mood-btn active" data-mood="general" onclick="ddSetSessionMood('general')">✦ General</button>
+      <button type="button" class="dd-mood-btn" data-mood="llamadas" onclick="ddSetSessionMood('llamadas')">☎ Modo Llamadas</button>
+      <button type="button" class="dd-mood-btn" data-mood="tiquetes" onclick="ddSetSessionMood('tiquetes')">🎫 Modo Tiquetes</button>
+      <button type="button" class="dd-mood-btn" data-mood="media" onclick="ddSetSessionMood('media')">📷 Modo Media</button>
+    </div>
+  </div>
+
       <div id="emptyStateContainer" class="empty-state-wrap">
         <div class="dropzone-card" onclick="triggerCSVImport()">
           <div class="dropzone-icon">
@@ -7635,320 +7887,7 @@
     });
 
   </script>
-  <script>
-
-    /* =========================================================================
-       PLASTILINA STUDIO INTEGRATION (PALETTE + MERCHANT PORTAL QUICK HUB)
-       ========================================================================= */
-    window.addEventListener('DOMContentLoaded', () => {
-      // Register Plastilina Studio palette in PALETTES list if not already present
-      if (Array.isArray(window.PALETTES) && !window.PALETTES.some(p => p.id === 'plastilina-studio')) {
-        window.PALETTES.splice(1, 0, {
-          id: 'plastilina-studio',
-          name: 'Plastilina Studio',
-          desc: 'Arcilla pastel cálida, azul pizarra y terracota',
-          swatches: ['#F7EAE4', '#4D6B9A', '#C67D6B', '#261E1C']
-        });
-      }
-
-      setTimeout(() => {
-        const carteraLayout = document.querySelector('.cartera-bento-layout');
-        if (carteraLayout && !document.getElementById('ddPlastilinaPortalBar')) {
-          const bar = document.createElement('div');
-          bar.id = 'ddPlastilinaPortalBar';
-          bar.className = 'bento-span-12 dd-portal-studio-bar';
-          bar.innerHTML = `
-            <div class="flex-wrap-gap" style="gap:10px;">
-              ${typeof ddGetClayImgHtml === 'function' ? ddGetClayImgHtml('otros', 'dd-clay-avatar', 'Merchant Portal') : ''}
-              <div>
-                <div style="font-weight:700; font-size:14.5px; line-height:1.15;">Merchant Portal — Estética Plastilina</div>
-                <div class="text-muted" style="font-size:12px;">Accesos rápidos a portales, paleta Plastilina y vistas de cartera</div>
-              </div>
-            </div>
-            <div class="flex-wrap-gap" style="gap:7px;">
-              <button type="button" class="btn btn-outline btn-xs" onclick="appState.uiPrefs.palette='plastilina-studio'; if(typeof applyVisualPreferences==='function') applyVisualPreferences(true); if(typeof renderSettingsDrawer==='function') renderSettingsDrawer(); showToast('Paleta Plastilina Studio activada.', 'success');">
-                ✦ Estilo Plastilina
-              </button>
-              <button type="button" class="btn btn-outline btn-xs" onclick="ddOpenSelectedOrFirstPortal('store')">
-                Mx Store Portal ↗
-              </button>
-              <button type="button" class="btn btn-outline btn-xs" onclick="ddOpenSelectedOrFirstPortal('business')">
-                Mx Business ↗
-              </button>
-              <button type="button" class="btn btn-outline btn-xs" onclick="ddOpenSelectedOrFirstPortal('sf')">
-                Salesforce ↗
-              </button>
-            </div>
-          `;
-          const kpiSpan = carteraLayout.querySelector('.bento-span-12');
-          if (kpiSpan && kpiSpan.nextSibling) {
-            carteraLayout.insertBefore(bar, kpiSpan.nextSibling);
-          } else {
-            carteraLayout.prepend(bar);
-          }
-        }
-      }, 220);
-    });
-
-    function ddOpenSelectedOrFirstPortal(kind) {
-      const target = (appState.merchants || []).find(m => String(m.id) === String(uiState.selectedMerchantId))
-        || (typeof getFilteredMerchants === 'function' ? getFilteredMerchants()[0] : null)
-        || (appState.merchants || [])[0];
-      if (!target) {
-        showToast('Importa un CSV o selecciona un merchant para abrir su portal.', 'info');
-        return;
-      }
-      let url = '';
-      if (kind === 'sf' && typeof buildMerchantSfUrl === 'function') {
-        url = buildMerchantSfUrl(target);
-      } else if (kind === 'business' && typeof buildMxBusinessUrl === 'function') {
-        url = buildMxBusinessUrl(target);
-      } else if (typeof buildMxPortalUrl === 'function') {
-        url = buildMxPortalUrl(target.stores?.[0]);
-      }
-      if (!url) {
-        showToast(`No hay ID disponible para abrir este enlace en ${target.name}.`, 'info');
-        return;
-      }
-      window.open(url, '_blank', 'noopener,noreferrer');
-    }
-
-  </script>
-  <script>
-
-    /* =========================================================================
-       V12 SMOOTH RENDER SCHEDULER (DEBOUNCED rAF TO PREVENT UI STUTTER)
-       ========================================================================= */
-    (function () {
-      let rafPending = false;
-      const origInject = window.ddInjectClayVisuals;
-
-      if (typeof origInject === 'function') {
-        window.ddInjectClayVisuals = function () {
-          if (rafPending) return;
-          rafPending = true;
-          requestAnimationFrame(() => {
-            rafPending = false;
-            try {
-              origInject.apply(this, arguments);
-            } catch (_) {}
-          });
-        };
-      }
-    })();
-
-  </script>
-  <script>
-
-    /* =========================================================================
-       V13 ADAPTIVE HERO BANNER INSIDE MERCHANT DETAIL DRAWER
-       ========================================================================= */
-    (function () {
-      function ddRenderDrawerHeroPhoto() {
-        const drawerBody = document.getElementById('drawerBody');
-        if (!drawerBody || !uiState || !uiState.selectedMerchantId) return;
-        const m = (appState.merchants || []).find(item => String(item.id) === String(uiState.selectedMerchantId));
-        if (!m) return;
-
-        const cKey = typeof ddResolveCuisineImageKey === 'function'
-          ? ddResolveCuisineImageKey(m.cuisine || '')
-          : 'otros';
-        const imgSrc = (window.DD_CLAY_IMAGES && (window.DD_CLAY_IMAGES[cKey] || window.DD_CLAY_IMAGES.otros)) || '';
-        if (!imgSrc) return;
-
-        let hero = document.getElementById('ddDrawerHeroCard');
-        if (!hero) {
-          hero = document.createElement('div');
-          hero.id = 'ddDrawerHeroCard';
-          hero.className = 'dd-drawer-hero-card';
-          hero.innerHTML = `
-            <img id="ddDrawerHeroImg" class="dd-drawer-hero-img" alt="" />
-            <div class="dd-drawer-hero-meta">
-              <div style="font-weight:700; font-size:17px; line-height:1.2;" id="ddDrawerHeroTitle"></div>
-              <div class="text-secondary mt-1" style="font-size:12.5px;" id="ddDrawerHeroSub"></div>
-              <div class="flex-wrap-gap mt-2" style="gap:6px;" id="ddDrawerHeroBadges"></div>
-            </div>
-          `;
-        }
-
-        const imgEl = hero.querySelector('#ddDrawerHeroImg');
-        const titleEl = hero.querySelector('#ddDrawerHeroTitle');
-        const subEl = hero.querySelector('#ddDrawerHeroSub');
-        const badgesEl = hero.querySelector('#ddDrawerHeroBadges');
-
-        if (imgEl) {
-          imgEl.src = imgSrc;
-          imgEl.alt = m.cuisine || m.name || 'Restaurante';
-        }
-        if (titleEl) titleEl.textContent = m.name || 'Merchant';
-        const marketsTxt = Array.isArray(m.markets) && m.markets.length ? m.markets.join(', ') : 'Sin mercado';
-        const storesLen = Array.isArray(m.stores) ? m.stores.length : 0;
-        if (subEl) subEl.textContent = `${m.cuisine || 'Restaurante'} · ${storesLen} ${storesLen === 1 ? 'tienda' : 'tiendas'} · ${marketsTxt}`;
-        if (badgesEl) {
-          const st = (m.tracking && m.tracking.status) || 'Sin contactar';
-          badgesEl.innerHTML = `<span class="badge">${escapeHtml(st)}</span>`;
-        }
-
-        if (drawerBody.firstChild !== hero) {
-          drawerBody.prepend(hero);
-        }
-      }
-
-      window.addEventListener('DOMContentLoaded', () => {
-        setTimeout(() => {
-          const prevOpen = window.openMerchantDrawer;
-          if (typeof prevOpen === 'function') {
-            window.openMerchantDrawer = function (...args) {
-              const res = prevOpen.apply(this, args);
-              requestAnimationFrame(ddRenderDrawerHeroPhoto);
-              return res;
-            };
-          }
-          const prevSwitch = window.switchDrawerTab;
-          if (typeof prevSwitch === 'function') {
-            window.switchDrawerTab = function (...args) {
-              const res = prevSwitch.apply(this, args);
-              requestAnimationFrame(ddRenderDrawerHeroPhoto);
-              return res;
-            };
-          }
-        }, 200);
-      });
-    })();
-
-  </script>
-  <script>
-
-    /* =========================================================================
-       V14 IMMEDIATE & OBSERVER-BACKED HERO PHOTO RENDERER FOR MERCHANT DRAWER
-       ========================================================================= */
-    (function () {
-      const FALLBACK_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
-        `<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
-          <rect width="160" height="160" rx="24" fill="#F6E9E3"/>
-          <circle cx="80" cy="70" r="34" fill="#E4B8A8"/>
-          <rect x="44" y="110" width="72" height="18" rx="9" fill="#C67D6B"/>
-        </svg>`
-      );
-
-      function getCurrentMerchant() {
-        const merchants = (window.appState && Array.isArray(window.appState.merchants))
-          ? window.appState.merchants
-          : [];
-        const selId = window.uiState && window.uiState.selectedMerchantId;
-        if (selId != null) {
-          const found = merchants.find(item => String(item.id) === String(selId));
-          if (found) return found;
-        }
-        const titleEl = document.getElementById('drawerMerchantName');
-        if (titleEl && titleEl.textContent && titleEl.textContent.trim() !== 'Merchant') {
-          const nameTxt = titleEl.textContent.trim();
-          const byName = merchants.find(item => String(item.name || '').trim() === nameTxt);
-          if (byName) return byName;
-          return { name: nameTxt, cuisine: (document.getElementById('drawerCuisineBadge')?.textContent || 'Restaurante').trim(), stores: [], markets: [] };
-        }
-        return null;
-      }
-
-      function getPhotoForMerchant(m) {
-        try {
-          const cKey = typeof window.ddResolveCuisineImageKey === 'function'
-            ? window.ddResolveCuisineImageKey(m.cuisine || m.name || '')
-            : 'otros';
-          if (window.DD_CLAY_IMAGES && (window.DD_CLAY_IMAGES[cKey] || window.DD_CLAY_IMAGES.otros)) {
-            return window.DD_CLAY_IMAGES[cKey] || window.DD_CLAY_IMAGES.otros;
-          }
-        } catch (_) {}
-        return FALLBACK_SVG;
-      }
-
-      function ddEnsureHeroInDrawer() {
-        const drawerBody = document.getElementById('drawerBody');
-        if (!drawerBody) return;
-        const m = getCurrentMerchant();
-        if (!m) return;
-
-        const imgSrc = getPhotoForMerchant(m);
-        let hero = document.getElementById('ddDrawerHeroCard');
-        if (!hero) {
-          hero = document.createElement('div');
-          hero.id = 'ddDrawerHeroCard';
-          hero.className = 'dd-drawer-hero-card';
-          hero.innerHTML = `
-            <img id="ddDrawerHeroImg" class="dd-drawer-hero-img" alt="" />
-            <div class="dd-drawer-hero-meta">
-              <div style="font-weight:700; font-size:19px; line-height:1.2;" id="ddDrawerHeroTitle"></div>
-              <div class="text-secondary mt-1" style="font-size:13px;" id="ddDrawerHeroSub"></div>
-              <div class="flex-wrap-gap mt-2" style="gap:6px;" id="ddDrawerHeroBadges"></div>
-            </div>
-          `;
-        }
-
-        const imgEl = hero.querySelector('#ddDrawerHeroImg');
-        const titleEl = hero.querySelector('#ddDrawerHeroTitle');
-        const subEl = hero.querySelector('#ddDrawerHeroSub');
-        const badgesEl = hero.querySelector('#ddDrawerHeroBadges');
-
-        if (imgEl && imgEl.getAttribute('src') !== imgSrc) {
-          imgEl.src = imgSrc;
-          imgEl.alt = m.cuisine || m.name || 'Restaurante';
-        }
-        if (titleEl) titleEl.textContent = m.name || 'Merchant';
-
-        const marketsTxt = Array.isArray(m.markets) && m.markets.length ? m.markets.join(', ') : 'Sin mercado';
-        const storesLen = Array.isArray(m.stores) ? m.stores.length : 0;
-        if (subEl) {
-          subEl.textContent = `${m.cuisine || 'Restaurante'} · ${storesLen} ${storesLen === 1 ? 'tienda' : 'tiendas'} · ${marketsTxt}`;
-        }
-        if (badgesEl) {
-          const st = (m.tracking && m.tracking.status) || 'Sin contactar';
-          const safeSt = typeof window.escapeHtml === 'function' ? window.escapeHtml(st) : st;
-          const safeCuisine = typeof window.escapeHtml === 'function' ? window.escapeHtml(m.cuisine || 'Restaurante') : (m.cuisine || 'Restaurante');
-          badgesEl.innerHTML = `<span class="badge badge-cuisine">${safeCuisine}</span><span class="badge">${safeSt}</span>`;
-        }
-
-        if (drawerBody.firstElementChild !== hero) {
-          drawerBody.prepend(hero);
-        }
-      }
-
-      function wrapDrawerFns() {
-        ['openMerchantDrawer', 'switchDrawerTab', 'renderDrawerTab', 'renderMerchantDrawer'].forEach(fnName => {
-          const orig = window[fnName];
-          if (typeof orig === 'function' && !orig._ddHeroWrapped) {
-            const wrapped = function (...args) {
-              const out = orig.apply(this, args);
-              ddEnsureHeroInDrawer();
-              requestAnimationFrame(ddEnsureHeroInDrawer);
-              return out;
-            };
-            wrapped._ddHeroWrapped = true;
-            window[fnName] = wrapped;
-          }
-        });
-      }
-
-      wrapDrawerFns();
-      window.addEventListener('DOMContentLoaded', () => {
-        wrapDrawerFns();
-        const drawerBody = document.getElementById('drawerBody');
-        if (drawerBody && typeof MutationObserver !== 'undefined') {
-          const obs = new MutationObserver(() => {
-            if (!document.getElementById('ddDrawerHeroCard') || drawerBody.firstElementChild?.id !== 'ddDrawerHeroCard') {
-              ddEnsureHeroInDrawer();
-            }
-          });
-          obs.observe(drawerBody, { childList: true });
-        }
-        const backdrop = document.getElementById('merchantDrawerBackdrop');
-        if (backdrop) {
-          backdrop.addEventListener('click', () => setTimeout(ddEnsureHeroInDrawer, 20));
-        }
-      });
-    })();
-
-  </script>
-                      <script>
+                              <script>
     /* =========================================================================
        V25 NO-BLUR SETTINGS BACKDROP + RANDOM COLOR COMBINATION GENERATOR
        ========================================================================= */
@@ -8856,5 +8795,330 @@
       });
     })();
   </script>
+
+      <script id="ddCleanPreloaderScript">
+    (function () {
+      let done = false;
+      let pct = 18;
+      const steps = [
+        { at: 22, status: 'Sincronizando estilos y paletas...', stage: 'ESTILOS' },
+        { at: 54, status: 'Conectando base local IndexedDB...', stage: 'DATOS' },
+        { at: 82, status: 'Activando accesos rápidos y agenda...', stage: 'WORKSPACE' },
+        { at: 100, status: 'Todo listo para trabajar.', stage: 'LISTO' }
+      ];
+
+      function setProgress(targetPct) {
+        pct = Math.max(pct, Math.min(100, targetPct));
+        const fill = document.getElementById('ddSplashBarFill');
+        const pctEl = document.getElementById('ddSplashPctText');
+        const statusEl = document.getElementById('ddSplashStatusText');
+        const stageEl = document.getElementById('ddSplashStageLabel');
+        if (fill) fill.style.width = pct + '%';
+        if (pctEl) pctEl.textContent = Math.round(pct) + '%';
+        for (let i = steps.length - 1; i >= 0; i--) {
+          if (pct >= steps[i].at) {
+            if (statusEl) statusEl.textContent = steps[i].status;
+            if (stageEl) stageEl.textContent = steps[i].stage;
+            break;
+          }
+        }
+      }
+
+      const timer = setInterval(() => {
+        if (done) return;
+        setProgress(pct + (pct < 75 ? 14 : 6));
+      }, 130);
+
+      function finishPreloader() {
+        if (done) return;
+        done = true;
+        clearInterval(timer);
+        setProgress(100);
+        const el = document.getElementById('ddBootPreloader');
+        if (!el) return;
+        setTimeout(() => {
+          el.classList.add('dd-preloader-done');
+          setTimeout(() => {
+            if (el && el.parentNode) el.parentNode.removeChild(el);
+          }, 480);
+        }, 160);
+      }
+
+      if (document.readyState === 'complete') {
+        setTimeout(finishPreloader, 360);
+      } else {
+        window.addEventListener('load', () => setTimeout(finishPreloader, 360), { once: true });
+        setTimeout(finishPreloader, 1500);
+      }
+    })();
+  </script>
+  <script id="ddVibeCodingScript">
+    (function () {
+      const VIBE_PREFS_KEY = 'dd_vibe_coding_prefs_v1';
+      const prefs = {
+        soundEnabled: true,
+        mood: 'general'
+      };
+
+      try {
+        const saved = JSON.parse(localStorage.getItem(VIBE_PREFS_KEY) || 'null');
+        if (saved && typeof saved === 'object') {
+          if (typeof saved.soundEnabled === 'boolean') prefs.soundEnabled = saved.soundEnabled;
+          if (typeof saved.mood === 'string') prefs.mood = saved.mood;
+        }
+      } catch (_) {}
+
+      function savePrefs() {
+        try { localStorage.setItem(VIBE_PREFS_KEY, JSON.stringify(prefs)); } catch (_) {}
+      }
+
+      // Soft lo-fi / macOS WebAudio pop & chime (zero external audio files needed)
+      window.ddPlayVibeSound = function (kind = 'pop') {
+        if (!prefs.soundEnabled) return;
+        if (document.documentElement.getAttribute('data-motion') === 'reduced') return;
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!window.__ddVibeCtx) window.__ddVibeCtx = new AudioCtx();
+          const ctx = window.__ddVibeCtx;
+          if (ctx.state === 'suspended') ctx.resume();
+
+          const now = ctx.currentTime;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          if (kind === 'chime') {
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(523.25, now);
+            osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.16);
+            gain.gain.setValueAtTime(0.035, now);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.22);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.23);
+          } else {
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(340, now);
+            osc.frequency.exponentialRampToValueAtTime(510, now + 0.065);
+            gain.gain.setValueAtTime(0.025, now);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.08);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.085);
+          }
+        } catch (_) {}
+      };
+
+      window.ddToggleVibeSound = function () {
+        prefs.soundEnabled = !prefs.soundEnabled;
+        savePrefs();
+        updateSoundButton();
+        if (prefs.soundEnabled) window.ddPlayVibeSound('chime');
+        if (typeof showToast === 'function') {
+          showToast(prefs.soundEnabled ? 'Sonido suave activado.' : 'Sonido silencioso activado.', 'info');
+        }
+      };
+
+      function updateSoundButton() {
+        const btn = document.getElementById('ddSoundToggleBtn');
+        if (!btn) return;
+        btn.textContent = prefs.soundEnabled ? '♪ Sonido: ON' : '♪ Sonido: OFF';
+      }
+
+      function updateGreeting() {
+        const badge = document.getElementById('ddGreetingBadge');
+        const pace = document.getElementById('ddDayPaceText');
+        if (!badge || !pace) return;
+        const h = new Date().getHours();
+        let saludo = '☀️ Buenos días';
+        let ritmo = 'Bloque de mañana · ideal para seguimiento y contactos';
+        if (h >= 12 && h < 19) {
+          saludo = '🌤️ Buenas tardes';
+          ritmo = 'Bloque de tarde · ideal para tiquetes, fotos y follow-ups';
+        } else if (h >= 19 || h < 5) {
+          saludo = '🌙 Buenas noches';
+          ritmo = 'Modo nocturno · revisión tranquila y cierre de pendientes';
+        }
+        badge.textContent = saludo;
+        pace.textContent = ritmo;
+      }
+
+      window.ddSetSessionMood = function (mood) {
+        prefs.mood = mood || 'general';
+        savePrefs();
+        document.querySelectorAll('.dd-mood-btn').forEach((btn) => {
+          btn.classList.toggle('active', btn.getAttribute('data-mood') === prefs.mood);
+        });
+        window.ddPlayVibeSound('pop');
+
+        const chkPromo = document.getElementById('chkPromoOpp');
+        const chkSl = document.getElementById('chkSlOpp');
+        const chkLowPhoto = document.getElementById('chkLowPhoto');
+        const sortBy = document.getElementById('sortBy');
+
+        if (prefs.mood === 'llamadas') {
+          if (sortBy) sortBy.value = 'recent_desc';
+          if (chkLowPhoto) chkLowPhoto.checked = false;
+          if (typeof onFilterChange === 'function') onFilterChange();
+          if (typeof showToast === 'function') showToast('Modo Llamadas: orden por último contacto.', 'info');
+        } else if (prefs.mood === 'tiquetes') {
+          if (chkPromo) chkPromo.checked = false;
+          if (chkSl) chkSl.checked = false;
+          if (typeof onFilterChange === 'function') onFilterChange();
+          if (typeof showToast === 'function') showToast('Modo Tiquetes: listo para gestionar casos.', 'info');
+        } else if (prefs.mood === 'media') {
+          if (chkLowPhoto) chkLowPhoto.checked = true;
+          if (sortBy) sortBy.value = 'photo_asc';
+          if (typeof onFilterChange === 'function') onFilterChange();
+          if (typeof showToast === 'function') showToast('Modo Media: filtrando cobertura de fotos < 60%.', 'info');
+        } else {
+          if (typeof showToast === 'function') showToast('Modo General activo.', 'info');
+        }
+      };
+
+      // Atmosphere presets that set custom CSS variables cleanly
+      window.ddApplyVibeAtmosphere = function (preset) {
+        const root = document.documentElement;
+        if (preset === 'cafe-manana') {
+          root.style.setProperty('--dd-color-bg', '#F6EFE4');
+          root.style.setProperty('--dd-color-surface', '#FFFDF9');
+          root.style.setProperty('--dd-color-accent', '#5C3D2E');
+          root.style.setProperty('--dd-color-accent-text', '#FFFDF9');
+          root.style.setProperty('--dd-color-title', '#2A1B14');
+          root.style.setProperty('--dd-font-title', "'Georgia', 'Calibri', serif");
+          root.style.setProperty('--dd-font-body', "'Calibri', 'Arial', sans-serif");
+        } else if (preset === 'atardecer-suave') {
+          root.style.setProperty('--dd-color-bg', '#F7ECEC');
+          root.style.setProperty('--dd-color-surface', '#FFFBFB');
+          root.style.setProperty('--dd-color-accent', '#8E3B52');
+          root.style.setProperty('--dd-color-accent-text', '#FFFFFF');
+          root.style.setProperty('--dd-color-title', '#2B151C');
+          root.style.setProperty('--dd-font-title', "'Trebuchet MS', 'Calibri', sans-serif");
+          root.style.setProperty('--dd-font-body', "'Calibri', 'Arial', sans-serif");
+        } else if (preset === 'terminal-nocturno') {
+          root.style.setProperty('--dd-color-bg', '#0D131A');
+          root.style.setProperty('--dd-color-surface', '#16202C');
+          root.style.setProperty('--dd-color-accent', '#38BDF8');
+          root.style.setProperty('--dd-color-accent-text', '#081018');
+          root.style.setProperty('--dd-color-title', '#E6F1FA');
+          root.style.setProperty('--dd-font-title', "'Consolas', 'Courier New', monospace");
+          root.style.setProperty('--dd-font-body', "'Consolas', 'Calibri', monospace");
+        }
+        window.ddPlayVibeSound('chime');
+        if (typeof showToast === 'function') showToast('Ambiente aplicado.', 'success');
+      };
+
+      // Inject Vibe Presets inside Configuración -> Paletas & Contraste
+      function injectAtmospherePresetsInSettings() {
+        const body = document.getElementById('settingsDrawerBody');
+        if (!body || document.getElementById('ddVibeAtmosphereBox')) return;
+        const studio = body.querySelector('.dd-customizer-studio');
+        if (!studio) return;
+
+        const box = document.createElement('div');
+        box.id = 'ddVibeAtmosphereBox';
+        box.className = 'dd-studio-box';
+        box.innerHTML = `
+          <div class="flex-between">
+            <strong style="font-size:13.5px;">✦ Ambientes Vibe Coding</strong>
+            <span class="text-muted" style="font-size:11.5px;">Un clic</span>
+          </div>
+          <div class="dd-vibe-preset-grid">
+            <button type="button" class="dd-vibe-preset-btn" onclick="ddApplyVibeAtmosphere('cafe-manana')">
+              <span class="dd-vibe-preset-title">☕ Café de la Mañana</span>
+              <span class="dd-vibe-preset-sub">Tostado cálido y crema</span>
+            </button>
+            <button type="button" class="dd-vibe-preset-btn" onclick="ddApplyVibeAtmosphere('atardecer-suave')">
+              <span class="dd-vibe-preset-title">🌅 Atardecer Suave</span>
+              <span class="dd-vibe-preset-sub">Rosado suave y vino</span>
+            </button>
+            <button type="button" class="dd-vibe-preset-btn" onclick="ddApplyVibeAtmosphere('terminal-nocturno')">
+              <span class="dd-vibe-preset-title">⌨️ Terminal Nocturno</span>
+              <span class="dd-vibe-preset-sub">Oscuro con acento cian</span>
+            </button>
+          </div>
+        `;
+        studio.prepend(box);
+      }
+
+      // Cursor spotlight tracking across bento tiles & KPI cells
+      document.addEventListener('pointermove', (e) => {
+        if (document.documentElement.getAttribute('data-motion') === 'reduced') return;
+        const tile = e.target && e.target.closest ? e.target.closest('.kpi-bento-cell, .bento-tile') : null;
+        if (!tile) return;
+        const rect = tile.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        tile.style.setProperty('--vibe-spot-x', x.toFixed(1) + '%');
+        tile.style.setProperty('--vibe-spot-y', y.toFixed(1) + '%');
+      }, { passive: true });
+
+      // Action sound & pop on key clicks
+      document.addEventListener('click', (e) => {
+        const btn = e.target && e.target.closest ? e.target.closest('button, .seg-tab-btn') : null;
+        if (!btn || btn.disabled) return;
+        if (btn.id === 'ddSoundToggleBtn') return;
+        const txt = (btn.textContent || '').toLowerCase();
+        if (txt.includes('guardar') || txt.includes('importar') || txt.includes('probar alerta')) {
+          window.ddPlayVibeSound('chime');
+        } else {
+          window.ddPlayVibeSound('pop');
+        }
+        const hostTile = btn.closest('.kpi-bento-cell, .bento-tile');
+        if (hostTile) {
+          hostTile.classList.remove('dd-vibe-pop');
+          void hostTile.offsetWidth;
+          hostTile.classList.add('dd-vibe-pop');
+        }
+      });
+
+      // Enhance toggleFocusMode with Zen Focus state
+      const origToggleFocus = window.toggleFocusMode;
+      window.toggleFocusMode = function () {
+        document.body.classList.toggle('dd-zen-focus');
+        const isZen = document.body.classList.contains('dd-zen-focus');
+        if (typeof origToggleFocus === 'function' && false) {
+          origToggleFocus();
+        }
+        window.ddPlayVibeSound('pop');
+        if (typeof showToast === 'function') {
+          showToast(isZen ? 'Modo Zen / Enfoque activado.' : 'Vista completa restaurada.', 'info');
+        }
+      };
+
+      // Sync ribbon visibility with portfolio state
+      function syncRibbonVisibility() {
+        const ribbon = document.getElementById('ddVibeRibbon');
+        const portfolio = document.getElementById('portfolioContainer');
+        if (!ribbon || !portfolio) return;
+        const hasPortfolio = !portfolio.classList.contains('hidden');
+        ribbon.classList.toggle('hidden', !hasPortfolio);
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        updateGreeting();
+        updateSoundButton();
+        syncRibbonVisibility();
+        injectAtmospherePresetsInSettings();
+
+        const portfolio = document.getElementById('portfolioContainer');
+        if (portfolio && window.MutationObserver) {
+          const obs = new MutationObserver(() => {
+            syncRibbonVisibility();
+            updateGreeting();
+          });
+          obs.observe(portfolio, { attributes: true, attributeFilter: ['class'] });
+        }
+
+        const settingsBackdrop = document.getElementById('settingsDrawerBackdrop');
+        if (settingsBackdrop) {
+          settingsBackdrop.addEventListener('click', () => setTimeout(injectAtmospherePresetsInSettings, 60));
+        }
+      });
+    })();
+  </script>
+
 </body>
 </html>
